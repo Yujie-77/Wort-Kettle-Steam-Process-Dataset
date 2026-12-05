@@ -16,4 +16,4 @@ This repository contains de-identified time-series data from two steam-heated wo
 
 ## File naming
 
-Each CSV contains one run. For example, `batch_01_unit_A_run_01.csv` is run 01 for kettle `unit_A` in batch group `batch_01`. Run numbers start at `01` for each batch–kettle pair.
+Each CSV contains one run. For example, `batch_01_unit_A_run_01.csv` is run 01 for kettle `unit_A` in batch group `batch_01`.
